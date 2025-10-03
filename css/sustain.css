@@ -1,0 +1,156 @@
+/* Noah Ackermann 10/3/2025*/
+:root {
+    box-sizing: border-box;
+}
+
+/* default page font and sizing */
+body {
+    font-size: 16px;
+    line-height: 1.5;
+    font-family: Verdana;
+    margin: 0px;
+}
+
+/* styling nav links and header and content wrapper */
+header, nav ul, #content-wrapper {
+    width: 90%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* link color */
+a {
+    color: #008000;
+}
+
+/* logo positioning */
+#logo {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+
+/* header positioning */
+header {
+    position: relative;
+}
+
+header h1, nav ul {
+    padding-left: 50px;
+}
+
+/* nav links styling, positioning, and hover */
+nav {
+    background-color: #008000;
+
+}
+
+nav ul {
+    list-style-type: none;
+}
+
+nav ul li {
+    display: inline-block;
+}
+
+nav ul li a {
+    display: inline-block;
+    padding: 1rem;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    background-color: black;
+    color: #9ae39a;
+}
+
+/* image styling */
+main article img {
+    border: 3px double #333;
+    float: left;
+    margin-top: .5rem;
+    margin-bottom: .5rem;
+    margin-right: 1rem;
+}
+
+/* styling divs in section in main and positioning them */
+main section {
+    display: flex;
+}
+
+main section div {
+    background-color: #e7ffe7;
+    border: 1px solid #008000;
+    border-radius: 10px;
+    width: 100%;
+    margin-right: 1rem;
+    text-align: center;
+}
+
+/* header in div */
+main section div h2 {
+    background-color: #008000;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+    margin-top: 0px;
+    color: white;
+}
+
+/* img in div */
+main section div img {
+    border: 3px double #333;
+    display: block;
+    margin: auto;
+}
+
+/* styling and positioning EPA resource links */
+aside section {
+    background-color: white;
+    margin-bottom: 1rem; 
+    border: 1px solid #008000;
+}
+/* aside headers */
+aside h3 {
+    background-color: #008000;
+    color: white;
+    margin: 0px;
+    padding: .5rem;
+}
+/* aside links */
+aside a {
+    display: inline-block;
+    padding: .5rem;
+}
+
+
+#content-wrapper {
+    display: flex;
+}
+
+/* styling and positioning for aside in content wrapper div */
+#content-wrapper aside {
+    background-color: #ccc;
+    margin-right: 1rem;
+    padding: .5rem;
+    position: relative;
+    top: 20px;
+    order: -1;
+    width: 100%;
+}
+
+/* styling for header in the aside */
+main aside h2 {
+    margin-top: 0px;
+    white-space: nowrap;
+}
+
+/* getting things on the correct side of the screen */
+#content-wrapper main {
+    order: 1;
+    width: 400%;
+}
